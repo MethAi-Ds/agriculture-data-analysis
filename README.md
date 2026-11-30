@@ -20,15 +20,15 @@ An exploratory data analysis project investigating global crop yield patterns an
 📈📊 Project Visualization
 
 Average Crops yield by crops
-- <img src="images/crop_yield_by_crops.png" width="700" alt= "crop yield by crops">
+- <img src="images/crop_yield_by_crops.png" width="500" alt= "crop yield by crops">
 
 
 Crop yield Over Time
-- <img src="images/crop_yield_over_time.png" width="700" alt= "crop yield over time">
+- <img src="images/crop_yield_over_time.png" width="500" alt= "crop yield over time">
 
 
 Crop yield vs Temperature
-<img src="images/temperature_vs_yield.png" width="700" alt="crop yield vs temperature">
+<img src="images/temperature_vs_yield.png" width="500" alt="crop yield vs temperature">
 
 
 Tools Used
