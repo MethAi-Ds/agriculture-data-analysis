@@ -28,7 +28,7 @@ Crop yield Over Time
 
 
 Crop yield vs Temperature
-<img src="images/temperature_vs_yield.png" width="500" alt="crop yield vs temperature">
+- <img src="images/temperature_vs_yield.png" width="500" alt="crop yield vs temperature">
 
 
 Tools Used
